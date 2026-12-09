@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Alo Mobil</title>
+<meta name="description" content="Contactează Alo Mobil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<div class="bar">
+<a class="logo" href="index.html">Alo<b>Mobil</b></a>
+<input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Deschide meniul"><label for="menu-toggle" class="burger">Meniu</label>
+<nav aria-label="Navigare principală"><ul><li><a href="index.html">Acasă</a></li><li><a href="telefoane.html">Telefoane</a></li><li><a href="apple.html">Apple</a></li><li><a href="samsung.html">Samsung</a></li><li><a href="xiaomi.html">Xiaomi</a></li><li><a href="comparatie.html">Comparație</a></li><li><a href="accesorii.html">Accesorii</a></li><li><a href="oferte.html">Oferte</a></li><li><a href="despre.html">Despre noi</a></li><li><a href="contact.html" aria-current='page'>Contact</a></li></ul></nav>
+</div>
+</header>
+<main>
+<div class="wrap pg"><h1>Contact</h1><p class="lead">Scrie-ne ce telefon cauți și revenim cu o ofertă în aceeași zi.</p></div>
+<section><div class="wrap two"><form action="mailto:salut@alomobil.example" method="post" enctype="text/plain"><label for="nume">Nume</label><input id="nume" name="nume" minlength="2" autocomplete="name" required>
+<label for="tel">Telefon</label><input id="tel" name="telefon" type="tel" autocomplete="tel" pattern="[0-9+ ()\-]{8,}" title="Scrie un număr de telefon cu cel puțin 8 cifre" required>
+<label for="subiect">Subiect</label><input id="subiect" name="subiect" value="Ofertă">
+<label for="msg">Mesaj</label><textarea id="msg" name="mesaj" rows="4"></textarea>
+<p style="margin-top:1rem"><button class="btn" type="submit">Trimite mesajul</button></p><p class="lead" style="font-size:.92rem;margin-top:.6rem">Formularul se trimite prin aplicația ta de e-mail.</p>
+</form>
+<div class="card"><h3>Magazin</h3><p class="sp">Chișinău, str. Exemplu 10<br>Luni–vineri: 9:00–19:00<br>Sâmbătă: 10:00–16:00<br>Tel.: 022 000 000</p></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Alo Mobil. Prețurile sunt demonstrative.</span><span>Chișinău · tel. 022 000 000 · salut@alomobil.example</span></div></footer>
+</body>
+</html>
